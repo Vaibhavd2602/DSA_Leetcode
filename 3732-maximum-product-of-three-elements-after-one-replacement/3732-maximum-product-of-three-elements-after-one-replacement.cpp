@@ -1,0 +1,12 @@
+class Solution {
+public:
+    long long maxProduct(vector<int>& nums) {   // LeetCode ke starter code wala method name use karein
+        long long m1 = 0, m2 = 0;               // do sabse bade absolute values
+        for (int x : nums) {
+            long long a = abs((long long)x);
+            if (a > m1) { m2 = m1; m1 = a; }
+            else if (a > m2) m2 = a;
+        }
+        return m1 * m2 * 100000LL;
+    }
+};
